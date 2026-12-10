@@ -35,7 +35,7 @@ dependencies = []
 [dependency-groups]
 dev = [
     "pre-commit==4.7.0; python_version >= '3.15'",
-    "pyrefly==1.4.1",
+    "pyrefly==1.5.0",
     "pytest==9.1.1 ; python_full_version >= '3.15'",
     "pytest-cov==7.1.0",
     "pytest-xdist==3.8.0",
